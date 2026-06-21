@@ -1,7 +1,7 @@
-8579c4501bbfa56dafd10bd818a2f0f8 *DESCRIPTION
+fd2e795363f815e88b49ff376fe5684a *DESCRIPTION
 411857012c458970644db73b0155c154 *LICENSE
 76c6a84927bb58eac8007303429fbe4b *NAMESPACE
-c42c7f4dd359538c78022fc93e990b26 *NEWS.md
+630f96ae1194f254fff58aae5ec90cc6 *NEWS.md
 d942da469d0e9e21e91126f30b6662bd *R/calculations.R
 e6cb494c7720f982991536290a628f73 *R/run_app.R
 5f61d1fba175726afaed9f55edc4ee08 *README.md
@@ -12,5 +12,6 @@ bf6450b0daeaa62cb55a9ef60a42d409 *inst/doc/survSampleSize.Rmd
 a8e4aa2dac449b43c1e7549eb24b7612 *inst/shiny/app.R
 c7eaccbef8c2b2c86ce5d6cb61779f27 *man/run_app.Rd
 d3923ceeaaa61a155da17a4593ab52f4 *tests/testthat.R
-ecc0ff506adca704a1581d756f840628 *tests/testthat/test-calculations.R
+3eaeaaf531e10a9a2fcbf4f28e1e13a9 *tests/testthat/test-calculations.R
+8843e6dd7f26692a924a7bc4a6992476 *tests/testthat/testthat-problems.rds
 bf6450b0daeaa62cb55a9ef60a42d409 *vignettes/survSampleSize.Rmd

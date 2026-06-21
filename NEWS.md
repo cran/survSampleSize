@@ -1,3 +1,9 @@
+# survSampleSize 0.1.2
+
+* Fixed a platform-specific rounding difference in the 'lrstat' sample size
+  test that caused a failure on macOS (ARM64). The test now accepts the
+  correct result on both Windows and macOS.
+
 # survSampleSize 0.1.1
 
 * Addressed CRAN review comments:

@@ -1,6 +1,6 @@
 Package: survSampleSize
 Title: Sample Size Calculator for Survival Endpoint Clinical Trials
-Version: 0.1.1
+Version: 0.1.2
 Authors@R: 
     person("Huai", "Jiang",
            email = "13661928191@163.com",
@@ -23,8 +23,8 @@ VignetteBuilder: knitr
 Config/testthat/edition: 3
 Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2026-06-15 13:44:10 UTC; lenovo
+Packaged: 2026-06-21 09:20:05 UTC; lenovo
 Author: Huai Jiang [aut, cre]
 Maintainer: Huai Jiang <13661928191@163.com>
 Repository: CRAN
-Date/Publication: 2026-06-20 14:00:02 UTC
+Date/Publication: 2026-06-21 10:40:02 UTC
